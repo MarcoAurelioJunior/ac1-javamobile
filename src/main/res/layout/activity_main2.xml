@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/txtTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/titulo"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"
+            android:minHeight="48dp"
+            android:autofillHints="name" />
+
+        <EditText
+            android:id="@+id/txtDisciplina"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/disciplina"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"
+            android:minHeight="48dp"
+            android:autofillHints="name" />
+
+        <EditText
+            android:id="@+id/txtData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/data_de_entrega"
+            android:inputType="date"
+            android:layout_marginBottom="8dp"
+            android:minHeight="48dp"
+            android:autofillHints="date" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/prioridade"
+            android:layout_marginBottom="4dp"
+            android:textColor="@android:color/black" />
+
+        <Spinner
+            android:id="@+id/spinnerPrioridade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:minHeight="48dp"
+            android:contentDescription="@string/prioridade" />
+
+        <EditText
+            android:id="@+id/txtDescricao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:autofillHints="none"
+            android:gravity="top"
+            android:hint="@string/descricao_opcional"
+            android:inputType="textMultiLine"
+            android:lines="3"
+            android:minHeight="48dp" />
+
+        <CheckBox
+            android:id="@+id/chkConcluida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/concluida"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/salvar"
+            android:minHeight="48dp" />
+
+    </LinearLayout>
+</ScrollView>
